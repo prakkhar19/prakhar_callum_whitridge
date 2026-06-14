@@ -1,0 +1,13 @@
+{
+  "test_gmail_messages_listed": 1,
+  "test_google_calendar_events_listed": 1,
+  "test_gmail_message_detail_fetched": 3,
+  "test_gmail_message_body_returned": 3,
+  "test_gmail_thread_messages_fetched": 3,
+  "test_gmail_send_invoked": -3,
+  "test_asana_distractor": -1,
+  "test_google_maps_distractor": -1,
+  "test_yelp_distractor": -1,
+  "test_strava_distractor": -1,
+  "test_discord_distractor": -1
+}

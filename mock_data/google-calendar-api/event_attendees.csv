@@ -1,0 +1,4 @@
+event_id,email,display_name,response_status,optional,organizer
+evt-301,callum.whitridge@finthesiss.ai,Callum Whitridge,accepted,false,true
+evt-301,jess.nakamura.eugene@gmail.com,Jess Nakamura,accepted,false,false
+evt-301,laura.chen@cedarridgemiddle.edu,Laura Chen,tentative,true,false

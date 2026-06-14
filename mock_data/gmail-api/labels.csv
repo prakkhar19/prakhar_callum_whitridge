@@ -1,0 +1,7 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,17,3,14,3
+SENT,SENT,system,1,0,1,0
+STARRED,STARRED,system,1,0,1,0
+IMPORTANT,IMPORTANT,system,2,2,2,2
+Label_school,School,user,10,2,6,2
+Label_personal,Personal,user,8,1,8,1

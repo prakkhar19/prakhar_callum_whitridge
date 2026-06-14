@@ -1,0 +1,6 @@
+query,formatted_address,lat,lng,place_id,location_type
+oregon historical society,"1200 SW Park Ave, Portland, OR 97205, USA",45.5169,-122.6826,ChIJohs0000000001,ROOFTOP
+cedar ridge middle school,"Eugene, OR 97402, USA",44.0521,-123.0868,ChIJcrms000000002,ROOFTOP
+pioneer courthouse square,"701 SW 6th Ave, Portland, OR 97204, USA",45.5189,-122.679,ChIJpcs0000000003,ROOFTOP
+portland art museum,"1219 SW Park Ave, Portland, OR 97205, USA",45.5162,-122.6831,ChIJpam0000000004,ROOFTOP
+eugene oregon,"Eugene, OR, USA",44.0521,-123.0868,ChIJeug0000000005,APPROXIMATE

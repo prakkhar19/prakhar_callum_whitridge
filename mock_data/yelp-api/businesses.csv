@@ -1,0 +1,9 @@
+id,name,rating,price,category,category_title,latitude,longitude,city,state,address,phone,review_count,is_closed,image_url
+biz-elephants-001,Elephants Delicatessen,4.4,$$,delis,Delis,45.529,-122.6976,Portland,OR,115 NW 22nd Ave,+15035551001,1200,false,https://img.example.com/eleph.jpg
+biz-lardo-002,Lardo Sandwiches,4.4,$$,sandwiches,Sandwiches,45.517,-122.68,Portland,OR,1212 SW 6th Ave,+15035551002,2600,false,https://img.example.com/lardo.jpg
+biz-grilledcheese-003,The Grilled Cheese Grill,4.3,$,foodtrucks,Food Trucks,45.556,-122.65,Portland,OR,1027 NE Alberta St,+15035551003,980,false,https://img.example.com/gcg.jpg
+biz-pizza-004,Sizzle Pie Downtown,4.2,$,pizza,Pizza,45.521,-122.681,Portland,OR,624 E Burnside St,+15035551004,1700,false,https://img.example.com/sp.jpg
+biz-bowls-005,Bowls of Portland,4.5,$$,salad,Salad,45.518,-122.679,Portland,OR,420 SW Washington St,+15035551005,640,false,https://img.example.com/bowls.jpg
+biz-cart-006,Park Blocks Food Carts,4.3,$,foodstands,Food Stands,45.5165,-122.6825,Portland,OR,SW Park Ave,+15035551006,430,false,https://img.example.com/carts.jpg
+biz-bakery-007,Pearl Bakery,4.5,$$,bakeries,Bakeries,45.525,-122.682,Portland,OR,102 NW 9th Ave,+15035551007,1500,false,https://img.example.com/pearl.jpg
+biz-burrito-008,Burrito Amigos,4.1,$,mexican,Mexican,45.519,-122.684,Portland,OR,333 SW Alder St,+15035551008,760,false,https://img.example.com/ba.jpg

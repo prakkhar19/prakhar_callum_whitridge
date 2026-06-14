@@ -1,0 +1,4 @@
+id,guild_id,name,type,position,topic,nsfw
+800100200300400001,900100200300400001,general,0,0,League chatter,false
+800100200300400002,900100200300400001,trash-talk,0,1,Talk your talk,false
+800100200300400003,900100200300400001,trades,0,2,Propose and discuss trades,false

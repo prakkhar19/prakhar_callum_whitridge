@@ -1,0 +1,7 @@
+place_id,name,formatted_address,lat,lng,rating,user_ratings_total,types,business_status,price_level
+ChIJohs0000000001,Oregon Historical Society,"1200 SW Park Ave, Portland, OR 97205",45.5169,-122.6826,4.6,2140,museum|tourist_attraction|point_of_interest,OPERATIONAL,2
+ChIJpam0000000004,Portland Art Museum,"1219 SW Park Ave, Portland, OR 97205",45.5162,-122.6831,4.5,5300,museum|point_of_interest,OPERATIONAL,2
+ChIJpcs0000000003,Pioneer Courthouse Square,"701 SW 6th Ave, Portland, OR 97204",45.5189,-122.679,4.5,9800,tourist_attraction|point_of_interest,OPERATIONAL,0
+ChIJfood000000006,Elephants Delicatessen,"115 NW 22nd Ave, Portland, OR 97210",45.529,-122.6976,4.4,1200,restaurant|food|point_of_interest,OPERATIONAL,2
+ChIJfood000000007,Lardo Sandwiches,"1212 SW 6th Ave, Portland, OR 97204",45.517,-122.68,4.4,2600,restaurant|food,OPERATIONAL,2
+ChIJpark000000008,South Park Blocks,"SW Park Ave, Portland, OR 97205",45.516,-122.6829,4.7,1500,park|point_of_interest,OPERATIONAL,0
